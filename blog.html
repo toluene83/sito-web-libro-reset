@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Michele Grieco</title>
+  <meta name="description" content="Articoli su alimentazione, scienza, erboristeria e longevità mediterranea. Di Michele Grieco, farmacista ed erborista." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGAZIONE -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Michele Grieco <span>·</span> Il Reset Alimentare</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="il-libro.html">Il Libro</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="chi-sono.html">Chi sono</a></li>
+        <li><a href="guida-gratuita.html" style="color: var(--oro);">Guida Gratis</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HEADER PAGINA -->
+  <section class="bg-verde" style="padding: 4rem 0 3rem; text-align: center;">
+    <div class="container">
+      <p class="hero-label" style="color: var(--oro);">Approfondimenti</p>
+      <h1 style="color: var(--crema);">Blog</h1>
+      <p style="color: rgba(248,244,235,0.75); max-width: 560px; margin: 1rem auto 0;">
+        Scienza, alimentazione, erboristeria, longevità mediterranea.
+        Aggiornato regolarmente — niente mode, solo contenuto fondato.
+      </p>
+    </div>
+  </section>
+
+  <!-- FILTRI CATEGORIA -->
+  <section style="padding: 2rem 0; background: var(--bianco); border-bottom: 1px solid rgba(0,0,0,0.06);">
+    <div class="container" style="display:flex; gap: 0.8rem; flex-wrap: wrap;" id="filtri">
+      <span class="tag filtro attivo" data-cat="tutti" style="cursor:pointer; background: var(--verde); color: var(--crema); border-color: var(--verde);">Tutti</span>
+      <span class="tag filtro" data-cat="Alimentazione" style="cursor:pointer;">Alimentazione</span>
+      <span class="tag filtro" data-cat="Scienza" style="cursor:pointer;">Scienza</span>
+      <span class="tag filtro" data-cat="Erbe Selvatiche del Cilento" style="cursor:pointer;">Erbe Selvatiche del Cilento · Erboristeria</span>
+      <span class="tag filtro" data-cat="Longevità" style="cursor:pointer;">Longevità</span>
+      <span class="tag filtro" data-cat="Farmacologia" style="cursor:pointer;">Farmacologia</span>
+      <span class="tag filtro" data-cat="Salute" style="cursor:pointer;">Salute</span>
+      <span class="tag filtro" data-cat="Tradizione" style="cursor:pointer;">Tradizione</span>
+    </div>
+  </section>
+
+  <script>
+    document.querySelectorAll('.filtro').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        // Aggiorna stile bottoni
+        document.querySelectorAll('.filtro').forEach(function(b) {
+          b.style.background = '';
+          b.style.color = '';
+          b.style.borderColor = '';
+          b.classList.remove('attivo');
+        });
+        this.style.background = 'var(--verde)';
+        this.style.color = 'var(--crema)';
+        this.style.borderColor = 'var(--verde)';
+        this.classList.add('attivo');
+
+        var cat = this.getAttribute('data-cat');
+        document.querySelectorAll('.blog-grid article').forEach(function(card) {
+          var tag = card.querySelector('.card-tag') ? card.querySelector('.card-tag').textContent : '';
+          if (cat === 'tutti' || tag.indexOf(cat) !== -1) {
+            card.style.display = '';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+
+  <!-- LISTA ARTICOLI -->
+  <section>
+    <div class="container">
+      <div class="blog-grid">
+
+        <!-- ================================================
+             MODELLO ARTICOLO — copia e incolla questo blocco
+             per aggiungere nuovi articoli al blog.
+             Cambia: icona, tag, titolo, descrizione, data, link.
+             ================================================ -->
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-mediterranea.png" alt="Dieta mediterranea"></div>
+          <div class="card-body">
+            <p class="card-tag">Longevità · Cilento</p>
+            <h3>Il segreto dei centenari cilentani che il Reset Alimentare ha riscoperto</h3>
+            <p>Ancel Keys arrivò a Pioppi negli anni '50 e trovò qualcosa di inaspettato. Non era solo la dieta — era un intero modo di vivere il cibo. Ecco cosa ci ha insegnato.</p>
+            <span class="card-meta">Prossimamente</span>
+            <a href="il-libro.html" class="card-link">Scopri il libro →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-scienza.png" alt="Scienza"></div>
+          <div class="card-body">
+            <p class="card-tag">Scienza · Reset</p>
+            <h3>Mangiare sano nel modo sbagliato: i 7 errori che il Reset ribalta</h3>
+            <p>Yogurt scremato, frutta a ogni pasto, no ai grassi. Tutto quello che ci hanno insegnato sulla sana alimentazione — e perché spesso è esattamente l'opposto di quello che serve.</p>
+            <span class="card-meta">Prossimamente</span>
+            <a href="il-libro.html" class="card-link">Scopri il libro →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-erboristeria.png" alt="Erboristeria"></div>
+          <div class="card-body">
+            <p class="card-tag">Erbe Selvatiche del Cilento · Erboristeria</p>
+            <h3>Le piante officinali del Cilento: quello che un farmacista erborista vede ogni giorno</h3>
+            <p>Dalla camomilla al finocchio selvatico, dall'origano al fico d'india. Le piante che i nonni usavano non erano folklore — erano farmacologia prima che esistesse la parola.</p>
+            <span class="card-meta">Prossimamente</span>
+            <a href="il-libro.html" class="card-link">Scopri il libro →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-ozempic.png" alt="Ozempic"></div>
+          <div class="card-body">
+            <p class="card-tag">Farmacologia · Attualità</p>
+            <h3>Ozempic per dimagrire: quello che nessuno ti dice</h3>
+            <p>Semaglutide usato fuori indicazione da chi obeso non è. Gli effetti collaterali che emergono — compreso il problema agli occhi — e perché un farmaco non risolve il rapporto con il cibo.</p>
+            <span class="card-meta">Giugno 2026</span>
+            <a href="ozempic-dimagrire-effetti-collaterali.html" class="card-link">Leggi l'articolo →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-digiuno.png" alt="Digiuno"></div>
+          <div class="card-body">
+            <p class="card-tag">Scienza · Ricerca</p>
+            <h3>Digiuno, autofagia e tumori: cosa dice davvero la scienza</h3>
+            <p>Dal Nobel 2016 di Ohsumi agli studi di Valter Longo: apoptosi, IGF-1, mTOR e il collegamento con la longevità cilentana. Una lettura scientifica senza promesse facili.</p>
+            <span class="card-meta">Giugno 2026</span>
+            <a href="digiuno-autophagia-tumori-nobel.html" class="card-link">Leggi l'articolo →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-bpa-pfas.png" alt="BPA PFAS"></div>
+          <div class="card-body">
+            <p class="card-tag">Salute · Vita quotidiana</p>
+            <h3>BPA, PFAS e ormoni: i distruttori nascosti nella vita di tutti i giorni</h3>
+            <p>Scontrini, padelle antiaderenti, vestiti tecnici. I distruttori endocrini interferiscono con peso, ormoni e fertilità — e 5 piccole abitudini bastano a ridurre l'esposizione.</p>
+            <span class="card-meta">Giugno 2026</span>
+            <a href="bpa-pfas-distruttori-endocrini.html" class="card-link">Leggi l'articolo →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-infiammazione.png" alt="Infiammazione"></div>
+          <div class="card-body">
+            <p class="card-tag">Scienza · Reset</p>
+            <h3>Infiammazione silenziosa: il nemico invisibile che il Reset Alimentare impara a spegnere</h3>
+            <p>Non fa male, non si vede, ma è alla base di stanchezza cronica, peso che non cede e squilibri ormonali. Come certi cibi "sani" la alimentano — e cosa fare invece.</p>
+            <span class="card-meta">Prossimamente</span>
+            <a href="il-libro.html" class="card-link">Scopri il libro →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-glutine.png" alt="Glutine"></div>
+          <div class="card-body">
+            <p class="card-tag">Alimentazione · Reset</p>
+            <h3>Energia, digestione, umore: cosa cambia davvero quando reimposti il tuo modo di mangiare</h3>
+            <p>Non si tratta di perdere peso. Si tratta di come ti senti ogni mattina. Il Reset Alimentare parte da qui — da quello che noti nel quotidiano, non dalla bilancia.</p>
+            <span class="card-meta">Prossimamente</span>
+            <a href="il-libro.html" class="card-link">Scopri il libro →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-mediterranea.png" alt="Estate"></div>
+          <div class="card-body">
+            <p class="card-tag">Estate · Benessere quotidiano</p>
+            <h3>Disidratazione estiva: come bere davvero bene</h3>
+            <p>Stanchezza, mal di testa, concentrazione che cala. D'estate spesso è solo questo — non stai bevendo abbastanza. Un consiglio pratico dal Reset Alimentare che cambia la giornata.</p>
+            <span class="card-meta">Giugno 2026</span>
+            <a href="disidratazione-estate-come-bere.html" class="card-link">Leggi l'articolo →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-erboristeria.png" alt="Famiglia"></div>
+          <div class="card-body">
+            <p class="card-tag">Alimentazione · Famiglia</p>
+            <h3>Obesità infantile e cibi ultraprocessati: cosa stiamo facendo ai nostri figli</h3>
+            <p>Un bambino su tre in Italia è in sovrappeso. Non è colpa sua — è quello che gli mettiamo nel piatto. Dal supermercato alla natura, il Reset parte dal carrello della spesa.</p>
+            <span class="card-meta">Giugno 2026</span>
+            <a href="obesita-infantile-cibi-ultraprocessati.html" class="card-link">Leggi l'articolo →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-glutine.png" alt="Pane lievito madre"></div>
+          <div class="card-body">
+            <p class="card-tag">Tradizione · Cilento · Alimentazione</p>
+            <h3>Pane a lievito madre e pane bianco: perché il criscito del Cilento è un'altra cosa</h3>
+            <p>Nei borghi del Cilento il lievito madre si tramanda di generazione in generazione, sempre vivo. La scienza oggi spiega cosa lo rende diverso — e perché il picco glicemico non è lo stesso.</p>
+            <span class="card-meta">Giugno 2026</span>
+            <a href="pane-lievito-madre-criscito-cilento.html" class="card-link">Leggi l'articolo →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><img src="img/icon-erboristeria.png" alt="Finocchio selvatico"></div>
+          <div class="card-body">
+            <p class="card-tag">Erbe Selvatiche del Cilento · Erboristeria</p>
+            <h3>Finocchio selvatico: l'erba del Cilento che mio nonno sapeva già</h3>
+            <p>Gonfiore, digestione lenta, coliche — il finocchio selvatico cresceva ovunque e le nonne lo usavano senza sapere perché funzionasse. Oggi la scienza lo conferma. Prima puntata della serie "Erbe del Cilento".</p>
+            <span class="card-meta">Giugno 2026</span>
+            <a href="finocchio-selvatico-cilento-digestione.html" class="card-link">Leggi l'articolo →</a>
+          </div>
+        </article>
+
+        <!-- Fine lista articoli — aggiungi nuove card qui sopra -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <h2>Non perdere i prossimi articoli</h2>
+      <p>Iscriviti e ricevi un avviso quando pubblico qualcosa di nuovo. Niente spam.</p>
+      <a href="https://michele-ptgxsw.subscribepage.io" target="_blank" class="btn btn--oro" style="margin-top: 0.5rem;">Scarica la guida gratuita →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-logo">Michele Grieco <span>·</span> Il Reset Alimentare</div>
+      <nav><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="il-libro.html">Il Libro</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="chi-sono.html">Chi sono</a></li>
+        <li><a href="guida-gratuita.html" style="color: var(--oro);">Guida Gratis</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+      </ul></nav>
+      <div class="footer-copy">
+        &copy; 2026 Michele Grieco · michelegrieco.com<br>
+        Farmacista Erborista · Informatore Scientifico · Cilento, Campania<br>
+        <a href="mailto:michele@michelegrieco.com" style="color: rgba(248,244,235,0.5);">michele@michelegrieco.com</a> &nbsp;·&nbsp;
+        <a href="https://instagram.com/bushcraft_in_the_wild" target="_blank" style="color: rgba(248,244,235,0.5);">@bushcraft_in_the_wild</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

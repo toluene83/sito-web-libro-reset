@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- CAMBIA: titolo e descrizione per ogni articolo -->
+  <title>Titolo Articolo — Michele Grieco</title>
+  <meta name="description" content="Descrizione breve dell'articolo (max 160 caratteri). Usata da Google nei risultati di ricerca." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGAZIONE -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Michele Grieco <span>·</span> Il Reset Alimentare</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="this.nextElementSibling.classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="il-libro.html">Il Libro</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="chi-sono.html">Chi sono</a></li>
+        <li><a href="guida-gratuita.html" style="color: var(--oro);">Guida Gratis</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HEADER ARTICOLO -->
+  <section class="article-header">
+    <div class="container--narrow">
+      <!-- CAMBIA: categoria e titolo -->
+      <span class="tag">Alimentazione</span>
+      <h1 style="margin-top: 1.2rem;">
+        Titolo dell'articolo:<br>
+        <em>anche su due righe se serve</em>
+      </h1>
+      <p class="article-meta">
+        Di <strong>Michele Grieco</strong> &nbsp;·&nbsp; 12 giugno 2025 &nbsp;·&nbsp; 5 min di lettura
+      </p>
+    </div>
+  </section>
+
+  <!-- CORPO ARTICOLO -->
+  <section class="article-body">
+    <div class="container--narrow">
+
+      <!--
+        =====================================================
+        ISTRUZIONI PER SCRIVERE UN ARTICOLO
+        =====================================================
+
+        Questo è il tuo modello. Per ogni nuovo articolo:
+        1. Duplica questo file e rinominalo (es: dieta-mediterranea.html)
+        2. Cambia il <title>, la <meta description>, la categoria,
+           il titolo h1 e la data qui sopra
+        3. Scrivi il contenuto qui sotto usando questi elementi:
+
+        PARAGRAFO NORMALE → scrivi dentro <p>...</p>
+        TITOLO SEZIONE   → <h2>...</h2>
+        SOTTOTITOLO      → <h3>...</h3>
+        CITAZIONE        → usa il blocco .pullquote qui sotto
+        IMMAGINE         → <img src="img/nome.jpg" alt="descrizione">
+        GRASSETTO        → <strong>testo</strong>
+        CORSIVO          → <em>testo</em>
+        =====================================================
+      -->
+
+      <!-- LEAD: primo paragrafo, introduce il tema in modo diretto -->
+      <p style="font-size: 1.1rem; font-weight: 400;">
+        Inizia con qualcosa che cattura — una domanda, una storia, un fatto
+        sorprendente. Questo è il paragrafo che decide se il lettore continua
+        o torna indietro.
+      </p>
+
+      <p>
+        Prosegui con il contesto. Spiega il problema o il tema che stai affrontando.
+        Scrivi come parleresti a un paziente di fiducia: caldo, diretto, senza
+        gergo inutile — ma con precisione scientifica quando serve.
+      </p>
+
+      <!-- ESEMPIO PULLQUOTE -->
+      <div class="pullquote">
+        <p>
+          "Una frase significativa che vuoi mettere in evidenza. Può essere
+          una tua riflessione, o qualcosa che hai detto a un paziente."
+        </p>
+      </div>
+
+      <h2>Prima sezione: il problema</h2>
+      <p>
+        Approfondisci il tema. Qui puoi usare dati, studi, esempi pratici.
+        Ricorda di citare le fonti in modo semplice — non serve la nota a piè
+        di pagina: basta scrivere "uno studio pubblicato su Nature Medicine (2023)"
+        o "secondo le linee guida dell'OMS".
+      </p>
+      <p>
+        Puoi aggiungere quanti paragrafi vuoi. Tieni i paragrafi brevi:
+        3-5 righe al massimo, per facilitare la lettura su mobile.
+      </p>
+
+      <!-- ESEMPIO IMMAGINE (decommenta quando hai un'immagine reale) -->
+      <!--
+      <img src="img/nome-immagine.jpg" alt="Descrizione dell'immagine per accessibilità" />
+      <p style="font-size: 0.82rem; color: var(--testo-chiaro); text-align: center; margin-top: -0.5rem;">
+        Didascalia opzionale sotto l'immagine
+      </p>
+      -->
+
+      <h2>Seconda sezione: la risposta</h2>
+      <p>
+        Cosa ha scoperto la scienza? Cosa cambia nella pratica quotidiana?
+        Qui dai valore concreto al lettore — non solo informazione, ma
+        un modo diverso di guardare la questione.
+      </p>
+
+      <h3>Un sottotema specifico</h3>
+      <p>
+        Usa gli h3 per approfondire aspetti specifici all'interno di una sezione.
+        Non esagerare: se hai più di 3 sottosezioni, considera se l'articolo
+        non sta diventando troppo lungo.
+      </p>
+
+      <div class="pullquote">
+        <p>
+          "Un'altra citazione o riflessione chiave — funzionano bene
+          a metà articolo per 'respirare' e dare ritmo al testo."
+        </p>
+      </div>
+
+      <h2>Conclusione</h2>
+      <p>
+        Riprendi il filo iniziale. Se hai aperto con una storia, chiudila.
+        Se hai posto una domanda, rispondila. Lascia il lettore con qualcosa
+        di concreto: una consapevolezza nuova, un'azione semplice da fare,
+        o una prospettiva diversa.
+      </p>
+      <p>
+        Chiudi con calore — non in modo formale. Come chiuderesti una
+        conversazione con qualcuno che si fida di te.
+      </p>
+
+      <!-- FIRMA AUTORE -->
+      <div style="margin-top: 3rem; padding: 1.5rem; background: rgba(26,61,47,0.05); border-radius: 8px; display: flex; gap: 1.2rem; align-items: center;">
+        <div class="chi-sono-placeholder" style="width: 60px; height: 60px; font-size: 1.5rem; flex-shrink: 0;">👤</div>
+        <div>
+          <strong>Michele Grieco</strong><br>
+          <span style="font-size: 0.88rem; color: var(--testo-chiaro);">
+            Farmacista ed Erborista · Cilento, Italia<br>
+            Autore di <em>Il Reset Alimentare</em>
+          </span>
+        </div>
+      </div>
+
+      <!-- NAVIGAZIONE TRA ARTICOLI -->
+      <div style="margin-top: 3rem; display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
+        <a href="blog.html" style="color: var(--testo-chiaro); font-size: 0.9rem;">← Tutti gli articoli</a>
+        <!-- Decommenta e aggiorna per linkare all'articolo successivo -->
+        <!-- <a href="prossimo-articolo.html" style="color: var(--verde); font-size: 0.9rem;">Prossimo articolo →</a> -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <h2>Ti è piaciuto questo articolo?</h2>
+      <p>Iscriviti per ricevere i prossimi direttamente nella tua email.</p>
+      <a href="https://michele-ptgxsw.subscribepage.io" target="_blank" class="btn btn--oro" style="margin-top: 0.5rem;">Scarica la guida gratuita →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-logo">Michele Grieco <span>·</span> Il Reset Alimentare</div>
+      <nav><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="il-libro.html">Il Libro</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="chi-sono.html">Chi sono</a></li>
+        <li><a href="guida-gratuita.html" style="color: var(--oro);">Guida Gratis</a></li>
+        <li><a href="privacy-policy.html">Privacy</a></li>
+      </ul></nav>
+      <div class="footer-copy">
+        &copy; 2026 Michele Grieco · michelegrieco.com<br>
+        Farmacista Erborista · Informatore Scientifico · Cilento, Campania<br>
+        <a href="mailto:michele@michelegrieco.com" style="color: rgba(248,244,235,0.5);">michele@michelegrieco.com</a> &nbsp;·&nbsp;
+        <a href="https://instagram.com/bushcraft_in_the_wild" target="_blank" style="color: rgba(248,244,235,0.5);">@bushcraft_in_the_wild</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
